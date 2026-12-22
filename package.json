@@ -1,0 +1,33 @@
+{
+  "name": "waste-management-backend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test src/services/fee.test.ts src/services/request-transitions.test.ts src/services/request-number.test.ts src/services/query.test.ts src/services/image-upload.test.ts src/services/admin-helpers.test.ts src/services/recycling.test.ts src/services/sslcommerz.test.ts src/services/pickup-time.test.ts src/services/waste-assistant.test.ts src/services/notifications.test.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.11.0",
+    "cloudinary": "^2.12.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "helmet": "^9.0.0",
+    "jose": "^6.3.1",
+    "mongoose": "^9.13.6",
+    "multer": "^2.5.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/multer": "^2.3.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2"
+  }
+}
